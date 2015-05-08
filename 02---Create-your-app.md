@@ -19,9 +19,9 @@ note/admin.py
     admin.site.register(Note)
 
 
-Apply changes to DB:
+Run `manage.py` to apply changes to the database:
 
     python manage.py makemigrations note
     python manage.py migrate
 
-You can now view this in the admin.
+You can now view this in the admin at <http://localhost:8000/admin>
