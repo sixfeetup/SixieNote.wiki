@@ -6,10 +6,18 @@ Modify models.py and admin.py to contain your first model.
 
 note/models.py
 
-`class Note(models.Model):`
-    `title = models.CharField(max_length=200)`
-    `body = models.TextField()`
-    `pub_date = models.DateTimeField('date published')`
+    class Note(models.Model):
+        title = models.CharField(max_length=200)
+        body = models.TextField()
+        pub_date = models.DateTimeField('date published')
+
+note/admin.py
+
+    from django.contrib import admin
+    from .models import Note
+    
+    admin.site.register(Note)
+
 
 Apply changes to DB:
 
