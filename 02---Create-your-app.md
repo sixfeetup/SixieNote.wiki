@@ -18,10 +18,9 @@ note/admin.py
     
     admin.site.register(Note)
 
-
 Run `manage.py` to apply changes to the database:
 
     python manage.py makemigrations note
     python manage.py migrate
 
-You can now view this in the admin at <http://localhost:8000/admin>
+You can now view your new model in the admin at <http://localhost:8000/admin>.  You can create, edit, and delete instances of your model.  Try making some new notes (and editing and deleting them too).
