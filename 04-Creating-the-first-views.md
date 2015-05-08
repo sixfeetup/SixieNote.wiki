@@ -62,3 +62,7 @@ And `note/templates/note/detail.html`
 
     <h1>{{ note.title }}</h1>
     <p>{{ note.body }}</p>
+
+Now check out your work at <http://localhost:8000/notes/>.  You defined this in the top level URLs file, remember?.  
+
+Did you go to <http://localhost:8000/> and get an error?  (If not, try it out.)  That's not ideal, right?  We'll learn how to fix that in a future chapter.
