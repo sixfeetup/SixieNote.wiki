@@ -1,0 +1,1 @@
+Currently anyone can see these two new pages.
