@@ -46,7 +46,7 @@ First run:
 
     mkdir -p note/templates/note
 
-Then add in `index.html`
+Then add in `note/templates/note/index.html`
 
      {% if latest_note_list %}
        <ul>
@@ -58,7 +58,7 @@ Then add in `index.html`
       <p>No notes are available.</p>
     {% endif %}
 
-And `detail.html`
+And `note/templates/note/detail.html`
 
     <h1>{{ note.title }}</h1>
     <p>{{ note.body }}</p>
