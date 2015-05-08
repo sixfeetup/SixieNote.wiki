@@ -69,4 +69,4 @@ In `note/views.py`:
     def detail(request, note_id):
         ...
 
-You don't need to understand decorators now to use these, but if decorators in Python are new to you there are a lot of resources to help you understand what they are doing (<https://www.google.com/search?q=python+decorator>)
+You don't need to understand decorators now to use these, but if decorators in Python are new to you there are a [lot of resources](https://www.google.com/search?q=python+decorator) to help you understand what they are doing.
