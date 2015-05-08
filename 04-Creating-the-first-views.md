@@ -48,7 +48,7 @@ First run:
 
 Then add in `note/templates/note/index.html`
 
-     {% if latest_note_list %}
+    {% if latest_note_list %}
        <ul>
        {% for note in latest_note_list %}
          <li><a href="{% url 'note:detail' note.id %}">{{ note.title }}</a></li>
