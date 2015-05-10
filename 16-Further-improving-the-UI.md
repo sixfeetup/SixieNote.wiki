@@ -33,7 +33,7 @@ Update your views.  Make sure the `NoteCreate` inherits from the new `NoteMixin`
 
     class NoteCreate(LoginRequiredMixin, NoteMixin, CreateView):
 
-And `NoteUpdate`
+And in `NoteUpdate` inherit from `NoteMixin` and also override `get` and `post` to make sure a user only views or edits their own notes.
 
     class NoteUpdate(LoginRequiredMixin, NoteMixin, UpdateView):
 
