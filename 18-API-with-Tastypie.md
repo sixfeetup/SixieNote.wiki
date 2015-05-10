@@ -1,0 +1,18 @@
+Django lets you return JSON from a view, but designing an API is a lot of work.  Fortunately someone has already done that for you.  We will use the Tastypie package.
+
+## Installing Tastypie
+
+The version of Tastypie that pip will find by default is not new enough for Django 1.8, so install the latest version from Github:
+
+    $ pip install -e git+https://github.com/django-tastypie/django-tastypie#egg=TastyPie
+
+Tastypie offers an easy way to build an API: <https://django-tastypie.readthedocs.org/en/latest/>
+
+<http://localhost:8000/api/v1/note/schema/?format=json>
+<http://localhost:8000/api/v1/note/?format=json>
+
+Note: in order to make the API more interesting we have loosened the restriction here that prevents seeing other users posts. (For that matter, our API is wide open. Anyone can access the data, even people who are not authenticated.  We will get to that later.)
+
+## Setup
+
+In `elevennote/settings.py` modify `INSTALLED_APPS` and add `tastypie`
