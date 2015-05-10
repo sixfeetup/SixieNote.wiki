@@ -23,7 +23,7 @@ Django has a [system to serve static files](https://docs.djangoproject.com/en/1.
 Next, grab some pre-made templates:
 
     cd note
-    wget https://github.com/sixfeetup/ElevenNote/raw/master/templates-ch6.zip
+    wget https://github.com/sixfeetup/ElevenNote/raw/master/templates-ch06.zip
     unzip templates-ch6.zip   # If prompted to replace, say (Y)es
     cd ..
 
