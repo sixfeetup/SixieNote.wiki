@@ -49,4 +49,4 @@ Also, update the `note/urls.py` file to reference your new CBVs.  CBVs have an `
     url(r'^(?P<pk>[0-9]+)/$', NoteDetail.as_view(), name='detail'),
 
 
-A great resource for CBVs is [Classy CBV](https://ccbv.co.uk/).
+A handy resource for working with CBVs is [Classy CBV](https://ccbv.co.uk/).
