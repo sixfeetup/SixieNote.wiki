@@ -19,6 +19,42 @@ To do this we'll make a mixin that edits the context sent to the template to inc
            return context
 
 
+## Delete old views
+
+We no longer need the NoteList or NoteDetail views, so delete those in `views.py` and `urls.py`.
+
+## Update new views and URLs
+
+Here is a URL to automatically redirect <http://localhost:8000/notes/> to the new note page.
+
+    url(r'^$', lambda r: HttpResponseRedirect('new/'), name='index'),
+
+Update your views.  Make sure the `NoteCreate` inherits from the new `NoteMixin`:
+
+    class NoteCreate(LoginRequiredMixin, NoteMixin, CreateView):
+
+And `NoteUpdate`
+
+    class NoteUpdate(LoginRequiredMixin, NoteMixin, UpdateView):
+
+        ...
+
+            def get(self, request, *args, **kwargs):
+                self.object = self.get_object()
+    
+                if self.object.owner != self.request.user:
+                    raise PermissionDenied
+    
+                return super(NoteUpdate, self).get(request, *args, **kwargs)
+    
+            def post(self, request, *args, **kwargs):
+                self.object = self.get_object()
+    
+                if self.object.owner != self.request.user:
+                    raise PermissionDenied
+    
+                return super(NoteUpdate, self).post(request, *args, **kwargs)
+
 ## Get new templates
 
 Download the new templates:
@@ -26,4 +62,12 @@ Download the new templates:
     cd note
     wget https://github.com/sixfeetup/ElevenNote/raw/master/templates-ch16.zip
     unzip templates-ch16.zip   # If prompted to replace, say (Y)es
+    cd ..
+
+
+## CSS and Javascript
+
+    cd static
+    wget https://github.com/sixfeetup/ElevenNote/raw/master/static-elevennote-ch16.zip
+    unzip static-elevennote-ch16.zip
     cd ..
