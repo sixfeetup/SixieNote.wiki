@@ -54,3 +54,7 @@ You can also now see users info at:
 Schema: <http://localhost:8000/api/v1/user/schema/?format=json> 
 
 List: <http://localhost:8000/api/v1/user/?format=json>
+
+These API calls are open to anyone, there is no authentication taking place.  This isn't too dangerous because we restricted the allowed methods to only 'GET'.  But be careful with an open API.  If you allow POST, PUT, or DELETE then anyone can trash your data.
+
+In the next chapter we'll show how to restrict your API to authenticated users.
