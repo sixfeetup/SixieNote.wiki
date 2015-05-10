@@ -71,3 +71,9 @@ Download the new templates:
     wget https://github.com/sixfeetup/ElevenNote/raw/master/static-elevennote-ch16.zip
     unzip static-elevennote-ch16.zip
     cd ..
+
+## One CSS tweak
+
+In `static/bootstrap/css/bootstrap.css` in the `.navbar-right` definition remove this line:
+
+    margin-right: -15px;
