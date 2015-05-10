@@ -26,6 +26,10 @@ Update your list template to include the pagination:
 
 ## View
 
-Also update our view to sort the notes by oldest first using `order_by`.
+Our view currently returns only a user's notes, but it doesn't sort them.
 
-     return Note.objects.filter(owner=self.request.user).order_by('-pub_date')
+    return Note.objects.filter(owner=self.request.user)
+
+Update it to sort the notes by oldest first using `order_by`.
+
+    return Note.objects.filter(owner=self.request.user).order_by('-pub_date')
