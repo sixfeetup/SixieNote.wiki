@@ -4,7 +4,7 @@ First we need to deal with authentication.  Then we need to handle authorization
 
 ## Authentication
 
-In `note/api/resources.py:
+In `note/api/resources.py`:
 
 Import:
 
