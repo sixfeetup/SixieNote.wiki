@@ -51,6 +51,6 @@ And add this line into the `NoteResource` definition:
 
 ## Test
 
-Try seeing someone else's notes at: <http://localhost:8000/api/v1/note/?format=json&owner__username=[NOT YOU!]>
+Try seeing someone else's notes at: <http://localhost:8000/api/v1/note/?format=json&owner__username=SOMEONE_ELSE>
 
 It should return an empty list.
