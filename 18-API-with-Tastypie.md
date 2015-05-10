@@ -8,11 +8,40 @@ The version of Tastypie that pip will find by default is not new enough for Djan
 
 Tastypie offers an easy way to build an API: <https://django-tastypie.readthedocs.org/en/latest/>
 
-<http://localhost:8000/api/v1/note/schema/?format=json>
-<http://localhost:8000/api/v1/note/?format=json>
-
-Note: in order to make the API more interesting we have loosened the restriction here that prevents seeing other users posts. (For that matter, our API is wide open. Anyone can access the data, even people who are not authenticated.  We will get to that later.)
-
 ## Setup
 
 In `elevennote/settings.py` modify `INSTALLED_APPS` and add `tastypie`
+
+In `elevennote/urls.py` add in the following lines:
+
+    from tastypie.api import Api
+    from note.api.resources import NoteResource
+ 
+    v1_api = Api(api_name='v1')
+    v1_api.register(NoteResource())
+
+    ...
+    
+    url(r'^api/', include(v1_api.urls)),
+
+
+## Define resources
+
+Make a `note/api/resources.py` and create a `NoteResource` to define how the API will serve the note model.
+
+    from tastypie.resources import ModelResource
+    from ..models import Note
+
+
+    class NoteResource(ModelResource):
+        class Meta:
+            queryset = Note.objects.all()
+            allowed_methods = ['get']
+
+
+## Using the API
+
+Schema: <http://localhost:8000/api/v1/note/schema/?format=json>
+List: <http://localhost:8000/api/v1/note/?format=json>
+
+Note: in order to make the API more interesting we have loosened the restriction here that prevents seeing other users posts. (For that matter, our API is wide open. Anyone can access the data, even people who are not authenticated.  We will get to that later.)
