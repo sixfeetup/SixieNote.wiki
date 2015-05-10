@@ -10,7 +10,12 @@ Tastypie offers an easy way to build an API: <https://django-tastypie.readthedoc
 
 ## Setup
 
-In `elevennote/settings.py` modify `INSTALLED_APPS` and add `tastypie`
+In `elevennote/settings.py` modify `INSTALLED_APPS` and add 
+
+    INSTALLED_APPS = [
+        ...
+        `tastypie`,
+    ]
 
 In `elevennote/urls.py` add in the following lines:
 
@@ -42,6 +47,7 @@ Make a `note/api/resources.py` and create a `NoteResource` to define how the API
 ## Using the API
 
 Schema: <http://localhost:8000/api/v1/note/schema/?format=json>
+
 List: <http://localhost:8000/api/v1/note/?format=json>
 
 Note: in order to make the API more interesting we have loosened the restriction here that prevents seeing other users posts. (For that matter, our API is wide open. Anyone can access the data, even people who are not authenticated.  We will get to that later.)
