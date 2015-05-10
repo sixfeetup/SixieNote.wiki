@@ -1,3 +1,5 @@
+## Overview
+
 Currently anyone can see these new pages because there is no authentication in place.
 
 By the way, we'll talk about "authentication" and "authorization" a little bit in this class.  Keep in mind that:
@@ -5,6 +7,8 @@ By the way, we'll talk about "authentication" and "authorization" a little bit i
 * Authorization = permissions (what you are allowed to do)
 
 (If you want to read more: <http://stackoverflow.com/questions/6556522/authentication-versus-authorization>)
+
+## URLs
 
 Before we can lock down our views we need to create a way for users to login to our site.
 
@@ -34,6 +38,8 @@ Notice this line?
 
 That provided a redirect so that <http://localhost:8000/> goes to our app.  Try it out.
 
+## Templates
+
 We will need a template for our new login page.  
 
 First run this command:
@@ -53,6 +59,8 @@ And then create `note/templates/registration/login.html`:
       <input type="hidden" name="next" value="{{ next }}" />
       <input class="button small" type="submit" value="Submit"/>
     </form>
+
+## Views
 
 Django provides an easy way to specify that a view requires a user to login.  Import the `login_required` decorator and apply it to both your views:
 
