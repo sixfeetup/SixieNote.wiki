@@ -26,7 +26,7 @@ Did the mixin code look familiar?  We can now remove the dispatch methods from o
 1. Delete the dispatch method from both views.
 2. Add the LoginRequiredMixin in to the inheritance.  **Important! LoginRequiredMixin must come first in the inheritance list**
 
-
+.
     class NoteList(LoginRequiredMixin, ListView):
         ...
 
