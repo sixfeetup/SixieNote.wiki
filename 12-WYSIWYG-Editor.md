@@ -14,6 +14,13 @@ Unzip it into your static folder in a folder named `ckeditor`.
 
 ## Template changes
 
+Download the new templates:
+
+    cd note
+    wget https://github.com/sixfeetup/ElevenNote/raw/master/templates-ch12.zip
+    unzip templates-ch6.zip   # If prompted to replace, say (Y)es
+    cd ..
+
 
 ## Update settings
 
