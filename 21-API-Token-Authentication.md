@@ -49,6 +49,9 @@ Make sure to create a new URL entry for your profile view in `note/urls.py`
 
 There is a profile template available at: <https://github.com/sixfeetup/ElevenNote/raw/21-api-token-authentication/elevennote/note/templates/note/profile.html>.  Can you figure out where to put it?
 
+Also, in `note/templates/base.html` update the Profile link so that it points at our new profile page.  Make sure you use the same view name in here as you put in your URLs file.
+
+    <a href="{% url 'note:profile' %}">Profile</a>
 
 ## Test
 
