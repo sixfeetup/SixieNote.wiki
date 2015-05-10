@@ -1,8 +1,12 @@
 The admin panel is nice, but it is not intended for end-users.  As the name implies, it is an administrator's view.  In order to make custom pages to display your notes you need to create views.
 
+## Root URL file
+
 First, in your root URLs file - `elevennote/urls.py` - make an entry so that all URLs prefixed with /notes will get redirected to our app.
 
     url(r'^notes/', include('note.urls', namespace="note")),
+
+## Note URL file
 
 Now create a URLs file for your app (note: different than the one above!  Note the path) at `note/urls.py`.  
 
@@ -16,6 +20,8 @@ Now create a URLs file for your app (note: different than the one above!  Note t
     ]
 
 The top level URL file will redirect to the note URL file whenever the URL begins with `notes/`.
+
+## Views
 
 Now replace the content of note/views.py to make your first two new views.
 
@@ -40,6 +46,8 @@ The `index` view will return a list of notes.  It currently returns the 5 newest
 
 The `detail` view will return the details for a single note.  `pk` stands for "primary key".  Each note will have a unique number and this is referred to as its `pk`.
 
+## Templates
+
 Notice the html files we are referring to?  Those are called "templates" and we will need to create those or you will get an error that the template does not exist.  For now we'll just create really basic templates and we will improve them later.
 
 First run:
@@ -62,6 +70,8 @@ And `note/templates/note/detail.html`
 
     <h1>{{ note.title }}</h1>
     <p>{{ note.body }}</p>
+
+## Test
 
 Now check out your work at <http://localhost:8000/notes/>.  You defined this in the top level URLs file, remember?.  
 
