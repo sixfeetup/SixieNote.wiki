@@ -18,7 +18,7 @@ Download the new templates:
 
     cd note
     wget https://github.com/sixfeetup/ElevenNote/raw/master/templates-ch12.zip
-    unzip templates-ch6.zip   # If prompted to replace, say (Y)es
+    unzip templates-ch12.zip   # If prompted to replace, say (Y)es
     cd ..
 
 
