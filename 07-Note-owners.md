@@ -14,9 +14,9 @@ Whenever a model is changed the database schema needs to be updated.  To tell th
 
 ## Let a user to view only their notes
 
-Currently in the view we return the five newest notes, but there is no filtering done by owner.  Modify `note/view.py` to restrict the notes returned to those owned by the current user.
+Currently in the view we return the five newest notes, but there is no filtering done by owner.  Modify `note/view.py` to restrict the notes returned to those owned by the current user by [using a filter](https://docs.djangoproject.com/en/1.8/topics/db/queries/#retrieving-specific-objects-with-filters).
 
-    latest_note_list = Note.objects.**filter(owner=request.user)**.order_by('-pub_date')[:5]
+    latest_note_list = Note.objects.filter(owner=request.user).order_by('-pub_date')[:5]
 
 ## Update the admin
 
