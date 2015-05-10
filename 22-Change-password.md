@@ -51,6 +51,6 @@ Now that we have a profile page (added in Chapter 21) we can add in new function
             return super(ProfileView, self).form_valid(form)
 
 
-The new profile template: <https://github.com/sixfeetup/ElevenNote/blob/22-change-password/elevennote/note/templates/note/profile.html>
+The new profile template: <https://github.com/sixfeetup/ElevenNote/raw/22-change-password/elevennote/note/templates/note/profile.html>
 
 If the user provides a bad password (such as the fields not matching) the page will report the error to them.  But if the user successfully changes their password they do not get an indication, which is not great UX.  Can you extend this to add a notification?
