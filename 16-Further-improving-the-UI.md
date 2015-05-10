@@ -21,3 +21,9 @@ To do this we'll make a mixin that edits the context sent to the template to inc
 
 ## Get new templates
 
+Download the new templates:
+
+    cd note
+    wget https://github.com/sixfeetup/ElevenNote/raw/master/templates-ch16.zip
+    unzip templates-ch16.zip   # If prompted to replace, say (Y)es
+    cd ..
