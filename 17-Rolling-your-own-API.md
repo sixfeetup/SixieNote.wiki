@@ -37,3 +37,7 @@ Make a view that returns JSON.
 Don't forget a URL for your new view:
 
     url(r'^api/v1/list/$', JSONListView.as_view(), name='json-list')
+
+## Test
+
+Don't forget to test your new JSON endpoint.
