@@ -13,7 +13,7 @@ Modify your existing views to call this instead of raising a PermissionDenied th
 
 ## New view
 
-Make a new CBV for deleting a note.
+Make a new CBV for deleting a note.  Notice how it re-uses the `check_user_or_403` method we just put in the mixin to make sure a note can only be created by its own owner.
 
     class NoteDelete(LoginRequiredMixin, NoteMixin, DeleteView):
         model = Note
