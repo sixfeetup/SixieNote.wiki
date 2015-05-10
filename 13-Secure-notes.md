@@ -4,7 +4,7 @@ We will modify the detail to return a 403 code if a user tries to view someone e
 
 If you are not familiar with HTTP status codes, [read about them here](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes).
 
-Modify note/views.py
+Modify `note/views.py`:
 
     from django.core.exceptions import PermissionDenied
 
