@@ -50,6 +50,6 @@ Schema: <http://localhost:8000/api/v1/note/schema/?format=json>
 
 List: <http://localhost:8000/api/v1/note/?format=json>
 
-The URI for the note "details" view for any give item is given in the list.  Here is an example one for a note with pk=5: /api/v1/note/5/ 
+The URI for the note "details" view for any give item is given in the list.  Here is an example one for a note with pk=5: `/api/v1/note/5/`
 
 Note: in order to make the API more interesting we have loosened the restriction here that prevents seeing other users posts. (For that matter, our API is wide open. Anyone can access the data, even people who are not authenticated.  We will get to that later.)
