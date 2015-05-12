@@ -4,4 +4,5 @@ Fetch django, and two other dependencies.  Note that we have to install a newer 
 
     pip install django==1.8.1
     pip install django-wysiwyg==0.7.0
+    pip install django-debug-toolbar==1.3.0
     pip install -e git+https://github.com/django-tastypie/django-tastypie#egg=TastyPie
