@@ -18,11 +18,6 @@ To do this we'll make a mixin that edits the context sent to the template to inc
            
            return context
 
-
-## Delete old views
-
-We no longer need the NoteList or NoteDetail views, so delete those in `views.py` and `urls.py`.
-
 ## Update new views and URLs
 
 Here is a URL to automatically redirect <http://localhost:8000/notes/> to the new note page.
@@ -77,3 +72,8 @@ Download the new templates:
 In `static/bootstrap/css/bootstrap.css` in the `.navbar-right` definition remove this line:
 
     margin-right: -15px;
+
+
+## Delete old views
+
+We no longer need the NoteList or NoteDetail views, so delete those in `views.py` and `urls.py`.
