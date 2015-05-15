@@ -31,11 +31,11 @@ Make sure to add a new URL for this view in `urls.py`.
 
 Add some code to your template `note/templates/note/form.html`:
 
-       {% if object %}
-         <form action="{% url 'note:delete' object.pk %}" method="post" id="delete-note-form">
-            {% csrf_token %}
-            <a class="btn btn-default" id="delete-note">
-             <span class="glyphicon glyphicon-trash" aria-hidden="true"></span>
-           </a>
-         </form>
-       {% endif %}
+    {% if object %}
+      <form action="{% url 'note:delete' object.pk %}" method="post" id="delete-note-form">
+        {% csrf_token %}
+        <a class="btn btn-default" id="delete-note">
+          <span class="glyphicon glyphicon-trash" aria-hidden="true"></span>
+        </a>
+      </form>
+    {% endif %}
