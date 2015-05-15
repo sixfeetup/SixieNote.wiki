@@ -1,8 +1,8 @@
 Remember how one of the advantages of CBVs is the ability to easily share code via inheritance?  We need to add the login required decorator to each view we create if we want to require authentication, so this is a good spot to share code.
 
     @method_decorator(login_required)
-    def dispatch(self, *args, **kwargs):
-        return super(NoteList, self).dispatch(*args, **kwargs)
+    def dispatch(self, request, *args, **kwargs):
+        return super(NoteList, self).dispatch(request, *args, **kwargs)
 
 [Mixins](https://docs.djangoproject.com/en/1.8/topics/class-based-views/mixins/) are a place to put shared code to be used within views.  They are not meant to be standalone objects, but rather to provide common functionality to views.
 
