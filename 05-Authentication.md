@@ -31,7 +31,7 @@ Change your root URLs file `elevennote/urls.py` to look like this:
      
         # Our app
         url(r'^notes/', include('note.urls', namespace="note")),
- ]
+    ]
 
 Notice this line?
 `        url(r'^$', lambda r: HttpResponseRedirect('notes/')),`
